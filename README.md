@@ -15,8 +15,7 @@ Independent Researcher in Digital Economics & Product Systems
 
 - Product Architecture & Monetization
 - AdTech & Programmatic Infrastructure
-- Telecom, SaaS & Cloud Services
-- OTT & Digital Media
+- Telecom, OTT & Digital Media
 - Business Process & Voice Automation
 - Platform Ecosystems & Digital Partnerships
 
