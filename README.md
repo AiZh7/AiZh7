@@ -1,8 +1,6 @@
 # Aizhan Utegenova
 
-Independent Researcher in Digital Economics & Product Systems.
-
-I study how digital products create value and grow, and explore the application of emerging technologies, including generative AI, agentic systems and ArtTech.
+Independent Researcher in Digital Economics & Product Systems
 
 ## Research Interests
 
@@ -12,15 +10,6 @@ I study how digital products create value and grow, and explore the application 
 - Human-Technology Interaction
 - ArtTech & Creative Technologies
 
-## Professional & Research Timeline
-
-2012 - Present :: Digital Product Strategy, Development & Growth
-
-2020 - Present :: Independent Research
-
-2023 - Present :: Generative AI & Multimodal Systems
-
-2026 - Present :: AI Agents & Workflow Automation
 
 ## Core Expertise
 
