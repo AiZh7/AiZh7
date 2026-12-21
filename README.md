@@ -13,11 +13,12 @@ Product Manager & Independent Researcher
 
 ## Education
 
-MBA :: Finance & Financial Analysis
+MBA :: Financial Analysis
 
-BA :: Economics / World Economy
+BA :: World Economy
 
-Independent Study :: AI & Emerging Technologies
+Independent Practice :: Generative AI & Creative Technologies
+
 
 ## Professional Profile
 
