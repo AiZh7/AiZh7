@@ -1,23 +1,15 @@
 # Aizhan Utegenova
 
-Independent Researcher in Digital Economics & Product Systems
+Product Manager & Independent Researcher
 
 ## Research Interests
 
 - Digital Economics & Product Growth
 - AdTech & Programmatic Systems
-- AI Applications & Agentic Systems
-- Human-Technology Interaction
+- Human Agency & Autonomy
 - ArtTech & Creative Technologies
+- AI Applications & Intelligent Agents
 
-
-## Core Expertise
-
-- Product Architecture & Monetization
-- AdTech & Programmatic Infrastructure
-- Telecom, OTT & Digital Media
-- Business Process & Voice Automation
-- Platform Ecosystems & Digital Partnerships
 
 ## Education
 
